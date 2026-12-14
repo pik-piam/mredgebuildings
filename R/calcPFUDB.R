@@ -103,9 +103,9 @@ calcPFUDB <- function() {
                                   where = "mredgebuildings")
 
   # EDGE mapping
-  regmappingEDGE <- toolGetMapping(name  = "regionmappingEDGE.csv",
+  regmappingEDGE <- toolGetMapping(name  = "regionmappingEdgeBuildings.csv",
                                    type  = "regional",
-                                   where = "mredgebuildings")
+                                   where = "mrcommonsenergy")
 
 
 

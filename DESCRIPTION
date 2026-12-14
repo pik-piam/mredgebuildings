@@ -18,7 +18,7 @@ Depends:
     magclass (>= 6.11.0),
     mrdrivers (>= 4.0.7),
     mrenergy (>= 0.1.1),
-    mrcommonsenergy (>= 0.3.1)
+    mrcommonsenergy (>= 0.8.0)
 Imports:
     brick (>= 0.8.0),
     climbed (>= 1.1.3),
