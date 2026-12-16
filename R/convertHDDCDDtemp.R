@@ -13,9 +13,9 @@
 #' @export
 
 convertHDDCDDtemp <- function(x) {
-  mapping <- toolGetMapping(name = "regionmappingEDGE.csv",
+  mapping <- toolGetMapping(name = "regionmappingEdgeBuildings.csv",
                             type = "regional",
-                            where = "mredgebuildings")
+                            where = "mrcommonsenergy")
 
   toolAggregate(x, mapping,
                 from = "RegionCodeEUR_ETP", to = "CountryCode")

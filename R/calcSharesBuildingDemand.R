@@ -37,8 +37,8 @@ calcSharesBuildingDemand <- function(subtype = c("enduse", "carrier")) {
     as.quitte() %>%
     filter(!is.na(.data[["value"]]))
   urbanshare <- calcOutput("UrbanPast", aggregate = FALSE)
-  etpEurRegions <- toolGetMapping("regionmappingEDGE.csv",
-                                  type = "regional", where = "mredgebuildings")
+  etpEurRegions <- toolGetMapping("regionmappingEdgeBuildings.csv",
+                                  type = "regional", where = "mrcommonsenergy")
   regionalCorrespondence <- toolGetMapping("regionalCorrespondenceEDGECarrier.csv",
                                            type = "sectoral",
                                            where = "mredgebuildings")  %>%

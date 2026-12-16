@@ -108,9 +108,9 @@ calcSharesEU <- function(thermal = FALSE,
   ## Mappings =====
 
   # EDGE-B regional mapping
-  regmappingEDGE <- toolGetMapping(name  = "regionmappingEDGE.csv",
+  regmappingEDGE <- toolGetMapping(name  = "regionmappingEdgeBuildings.csv",
                                    type  = "regional",
-                                   where = "mredgebuildings")
+                                   where = "mrcommonsenergy")
 
   # WEO regional mapping
   regmappingWEO <- toolGetMapping(name  = "regionmappingWEO.csv",
